@@ -27,3 +27,12 @@ app.post('/api/test/:number', (req, res) => {
 app.listen(port, () => {
     console.log(`Server running on port ${port}`);
 });
+#package.json
+{
+  "name": "esb-test",
+  "version": "1.0.0",
+  "main": "app.js",
+  "dependencies": {
+    "express": "^4.18.0"
+  }
+}
